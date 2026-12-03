@@ -1,1 +1,1 @@
-print("i am prashanth and i only  gandu")
+print("i am gandu")
